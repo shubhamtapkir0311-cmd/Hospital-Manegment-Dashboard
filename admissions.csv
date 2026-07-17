@@ -1,0 +1,11 @@
+PatientID,FullName,Age,Gender,AdmissionDate,DischargeDate,Diagnosis,Ward,Doctor,TotalBill
+P001,Arjun Mehta,45,M,01-05-2026,05-05-2026,Pneumonia,General,Dr. R. Sharma,15000
+P002,Neha Kapoor,32,F,03-05-2026,07-05-2026,Fracture - Left Arm,Orthopedic,Dr. S. Verma,22000
+P003,Rahul Singh,60,M,04-05-2026,10-05-2026,Diabetes Complications,ICU,Dr. P. Nair,48000
+P004,Ananya Iyer,27,F,05-05-2026,06-05-2026,Migraine,General,Dr. K. Rao,8000
+P005,Vikram Desai,53,M,06-05-2026,12-05-2026,Heart Attack,Cardiology,Dr. M. Kulkarni,75000
+P006,Meera Joshi,41,F,07-05-2026,09-05-2026,Asthma,General,Dr. R. Sharma,12000
+P007,Sanjay Patil,38,M,08-05-2026,15-05-2026,Appendicitis,Surgery,Dr. A. Gupta,30000
+P008,Priya Nair,29,F,09-05-2026,11-05-2026,Food Poisoning,General,Dr. K. Rao,9000
+P009,Manoj Kumar,65,M,10-05-2026,20-05-2026,Stroke,Neurology,Dr. V. Menon,95000
+P010,Kavita Sharma,50,F,11-05-2026,14-05-2026,Arthritis,Orthopedic,Dr. S. Verma,18000

@@ -1,0 +1,11 @@
+Patient_ID,Patient_Name,Age,Gender,Consultation_Date,Doctor_Name,Specialization,Follow_Up_Date,Consultation_Fee
+P001,Aarav Mehta,34,M,01-05-2026,Dr. Neha Sharma,Cardiology,15-05-2026,800
+P002,Ananya Iyer,28,F,02-05-2026,Dr. Rajesh Kulkarni,Dermatology,16-05-2026,600
+P003,Vihaan Kapoor,45,M,03-05-2026,Dr. Priya Nair,Endocrinology,03-06-2026,900
+P004,Meera Joshi,52,F,04-05-2026,Dr. Amit Deshmukh,Orthopedics,18-05-2026,750
+P005,Aditya Rao,39,M,05-05-2026,Dr. Sneha Patil,General Medicine,12-05-2026,500
+P006,Ishita Banerjee,31,F,06-05-2026,Dr. Karan Malhotra,ENT,20-05-2026,650
+P007,Arjun Singh,60,M,07-05-2026,Dr. Ritu Verma,Neurology,21-05-2026,1000
+P008,Kavya Menon,26,F,08-05-2026,Dr. Suresh Gupta,Pediatrics,22-05-2026,550
+P009,Rohan Das,48,M,09-05-2026,Dr. Anjali Mehta,Gastroenterology,23-05-2026,850
+P010,Simran Kaur,36,F,10-05-2026,Dr. Vivek Sharma,Psychiatry,10-06-2026,1200
